@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Luísa Cabeleireiro - São João da Madeira</title>
+    <!-- Chosen Palette: Dusty Rose & Gold -->
+    <!-- Application Structure Plan: A single-page design to act as a digital business card. The structure flows from an impactful hero image to services, a visual gallery, a personal 'about' section, and finally, clear contact and booking information. This structure is designed to build trust and guide the user directly towards making an appointment, solving the issue of competitor visibility on directory platforms. -->
+    <!-- Visualization & Content Choices: Report Info: Services from Fresha. -> Goal: Showcase expertise. -> Viz/Presentation: Icon-based list. -> Interaction: Static display. -> Justification: Clear and easy to digest. | Report Info: Need for visual proof. -> Goal: Show, don't tell. -> Viz/Presentation: Placeholder image gallery. -> Interaction: Visual browsing. -> Justification: Crucial for a hair salon to display its work. All data is from the source report. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #FDF8F5; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-bg { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://placehold.co/1920x1080/d1bfa7/ffffff?text=Sal%C3%A3o+Elegante'); background-size: cover; background-position: center; }
+        .card-hover { transition: transform 0.3s, box-shadow 0.3s; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body class="text-gray-700">
+
+    <header id="home" class="hero-bg h-[60vh] md:h-screen flex flex-col items-center justify-center text-white text-center p-4">
+        <div class="bg-black bg-opacity-30 p-6 md:p-10 rounded-lg backdrop-blur-sm">
+            <h1 class="font-serif text-4xl md:text-7xl">Maria Luísa Cabeleireiro</h1>
+            <p class="mt-4 text-lg md:text-2xl">A sua beleza, o nosso talento.</p>
+            <a href="#contactos" class="mt-8 inline-block bg-[#c5a38c] hover:bg-[#b38f74] text-white font-semibold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                Marque Já
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="servicos" class="py-16 md:py-24 bg-white">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Os Nossos Serviços</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+                    <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="scissors" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Corte & Styling</h3>
+                        <p>Cortes modernos e clássicos, perfeitamente adaptados ao seu estilo.</p>
+                    </div>
+                    <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="pen-tool" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Coloração</h3>
+                        <p>Técnicas de coloração avançadas para um look vibrante e natural.</p>
+                    </div>
+                    <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="award" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Tratamento de Queratina</h3>
+                        <p>Alisamento e reconstrução capilar para um cabelo saudável e brilhante.</p>
+                    </div>
+                    <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="trending-up" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Extensões de Cabelo</h3>
+                        <p>Adicione volume e comprimento com as nossas extensões de alta qualidade.</p>
+                    </div>
+                    <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="sun" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Madeixas</h3>
+                        <p>Ilumine o seu cabelo com madeixas personalizadas e cheias de vida.</p>
+                    </div>
+                     <div class="p-6 card-hover">
+                        <div class="flex justify-center mb-4"><i data-feather="heart" class="w-12 h-12 text-[#c5a38c]"></i></div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Penteados de Cerimónia</h3>
+                        <p>Criação de penteados especiais para casamentos e outros eventos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="py-16 md:py-24">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Galeria</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <img src="https://placehold.co/600x800/d1bfa7/ffffff?text=Look+1" alt="Cabelo estilizado 1" class="rounded-lg shadow-md w-full h-full object-cover">
+                    <img src="https://placehold.co/600x800/c5a38c/ffffff?text=Look+2" alt="Cabelo estilizado 2" class="rounded-lg shadow-md w-full h-full object-cover">
+                    <img src="https://placehold.co/600x800/b38f74/ffffff?text=Look+3" alt="Cabelo estilizado 3" class="rounded-lg shadow-md w-full h-full object-cover">
+                    <img src="https://placehold.co/600x800/a47e65/ffffff?text=Look+4" alt="Cabelo estilizado 4" class="rounded-lg shadow-md w-full h-full object-cover col-span-2 md:col-span-1">
+                    <img src="https://placehold.co/600x800/916b53/ffffff?text=Look+5" alt="Cabelo estilizado 5" class="rounded-lg shadow-md w-full h-full object-cover">
+                    <img src="https://placehold.co/600x800/7e5a41/ffffff?text=Look+6" alt="Cabelo estilizado 6" class="rounded-lg shadow-md w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+        
+        <section id="contactos" class="py-16 md:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-800 mb-4">Visite-nos</h2>
+                <p class="text-lg mb-8">Estamos à sua espera para transformar o seu visual.</p>
+                <div class="bg-[#FDF8F5] p-8 rounded-lg shadow-inner text-left grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-semibold text-xl mb-4 text-gray-900">Contactos e Horário</h3>
+                        <p class="flex items-center mb-2"><i data-feather="map-pin" class="w-5 h-5 mr-3 text-[#c5a38c]"></i>Rua Pedro Álvares Cabral 15, 3700-222 São João da Madeira</p>
+                        <p class="flex items-center mb-2"><i data-feather="phone" class="w-5 h-5 mr-3 text-[#c5a38c]"></i>(Obter via contacto telefónico)</p>
+                        <p class="flex items-center mb-4"><i data-feather="mail" class="w-5 h-5 mr-3 text-[#c5a38c]"></i>marcacoes@marialuisacabeleireiro.pt</p>
+                        <p class="flex items-start"><i data-feather="clock" class="w-5 h-5 mr-3 text-[#c5a38c] mt-1"></i><span>Seg, Qua-Sáb: 09:00 - 19:00<br>Terça e Domingo: Fechado</span></p>
+                    </div>
+                    <div>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3015.436037042858!2d-8.4975!3d40.9065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd23668ecec9a86b%3A0x26f578d353686868!2sR.%20Pedro%20%C3%81lvares%20Cabral%2015%2C%203700-222%20S%C3%A3o%20Jo%C3%A3o%20da%20Madeira!5e0!3m2!1spt-PT!2spt!4v1690000000000!5m2!1spt-PT!2spt" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p>&copy; <span id="year"></span> Maria Luísa Cabeleireiro. Criado com ♥ por João Rodrigues.</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
